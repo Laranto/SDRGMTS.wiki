@@ -5,7 +5,7 @@ As the name says, this should be a toolsuite for shadowrun gamemasters
 
 # Planned features:
 1. Procedural Character Generation Basics
-  * Shadow-Name
+  * Shadow-Name (Alias)
   * Meta Type
   * Gender
   * Description (voice, complexion, age, hair)
