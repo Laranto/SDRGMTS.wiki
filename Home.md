@@ -1,13 +1,14 @@
 Welcome to the SDRGMTS(Shadowrun Gamemaster Toolsuite) wiki!
 
-As the name sais, this should be a toolsuite for shadowrun gamemasters
+As the name says, this should be a toolsuite for shadowrun gamemasters
 
 
 # Planned features:
 1. Procedural Character Generation Basics
   * Shadow-Name
   * Meta Type
-  * Description (Voice, Looks)
+  * Gender
+  * Description (voice, complexion, age, hair)
 1. "Background"
   * Origin
   * Legal name based on origin
@@ -18,6 +19,9 @@ As the name sais, this should be a toolsuite for shadowrun gamemasters
 1. Save to chum5
 1. Stats & Skills
 1. Gear
+1. Parameterization
+  * Ganger / Corp
+  * Country of origin
 1. Other Tools
   * Generate encounter
   * Generate location
