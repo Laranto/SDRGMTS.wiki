@@ -12,3 +12,6 @@ As the name sais, this should be a toolsuite for shadowrun gamemasters
   * Gear
   * Description (Voice, Looks)
   * History
+* Generate encounter
+* Generate location
+* Generate run (Similiar to the one in the core rulebook, maybe some more details)
