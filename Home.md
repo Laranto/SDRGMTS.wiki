@@ -22,6 +22,7 @@ As the name says, this should be a toolsuite for shadowrun gamemasters
 1. Parameterization
   * Ganger / Corp
   * Country of origin
+  * Skillset area (Decker, Street Samurai, Rigger,...)
 1. Other Tools
   * Generate encounter
   * Generate location
