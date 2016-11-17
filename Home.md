@@ -28,7 +28,7 @@ As the name says, this should be a toolsuite for shadowrun gamemasters
   * Generate location
   * Generate run (Similiar to the one in the core rulebook, maybe some more details)
 
-# Description
+# Functional Description
 ## Runner Names
 Runner names should be generated using Adjectives & Nouns
 eg. RedRocket, Deadshooter, StandingStone
