@@ -27,3 +27,19 @@ As the name says, this should be a toolsuite for shadowrun gamemasters
   * Generate encounter
   * Generate location
   * Generate run (Similiar to the one in the core rulebook, maybe some more details)
+
+# Description
+## Runner Names
+Runner names should be generated using Adjectives & Nouns
+eg. RedRocket, Deadshooter, StandingStone
+
+## Meta types
+Distribution of metatypes should be at first according to general occurance. Later stages should take distribution of metatypes in a country in account and eventhe szene which the character is part of.
+Troll Manager? Reduced likehood. Troll ganger? Increased likehood.
+
+## Gender
+Gender distribution should be 50/50. Later with different groups according to discrimination (eg Atztecnologies) having more or fewer of a gender
+
+## Description
+At first it should throw together some description of the character by choosing description pieces according to gender and metatype.
+When groups are added it should take into account that some things are not matching well. The top manager with a skull tattoo over his face? I doubt it. Gangleader with that? Sounds good
